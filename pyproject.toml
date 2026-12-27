@@ -1,0 +1,25 @@
+[project]
+name = "ydjs-env-oci"
+version = "0.1.0"
+description = "OCI Local Control Plane CLI Manager and Always Free infrastructure guides."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "questionary>=2.1.1",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+ydjs-oci = "ydjs_env_oci.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
