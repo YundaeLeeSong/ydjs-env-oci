@@ -121,3 +121,32 @@ classification, and JSON payload schemas completely offline.
 ## License
 
 Released under the [MIT License](./LICENSE).
+
+## Cloud Provider Profile
+
+Peer environments -- [AWS][env-aws] | [Azure][env-azure] | [GCP][env-gcp] | **OCI**
+
+- **Key Products** -- Compute (Bare Metal / Ampere ARM), Object Storage, Block
+  Volumes, VCN, OKE, Autonomous DB, Exadata, AI Superclusters.
+- **Strengths and Best Fit** -- Bare-metal performance, native Oracle Database
+  and Exadata integration, 10 TB/month free global internet egress (`$0.0085/GB`
+  after in North America, Europe, and the UK), Always Free compute, and
+  dedicated AI GPU clusters. Best fit for Oracle DB workloads, egress-heavy
+  apps, cost-sensitive compute, and large-scale AI training.
+- **Key Trade-Offs** -- Smaller managed service catalog than AWS/Azure/GCP,
+  uniform Standard Object Storage (`$0.0255/GB`) costs slightly more than
+  US-baseline S3/Blob, egress overage rises to `$0.025/GB` in APAC/Japan/South
+  America, and Oracle DB licensing can offset raw compute savings.
+
+### Quarterly Benchmark Log
+
+| Quarter | Share | YoY Growth (Scope) | Footprint | Pricing Note | Notable Shift |
+| --- | --- | --- | --- | --- | --- |
+| Q3 2026 | 4% (#4) | +121% (`$7.4B` FY27 Q1) | 100+ Regions | 10 TB free, `$0.0085` NA/EU | FY27 Q2 +146% (`$10B`) |
+
+Sources -- Synergy Research Group (global share, tied with Alibaba at 4%) and
+official Oracle earnings, OCI regions, and public pricing documentation.
+
+[env-aws]: https://github.com/YundaeLeeSong/ydjs-env-aws#cloud-provider-profile
+[env-azure]: https://github.com/YundaeLeeSong/ydjs-env-azure#cloud-provider-profile
+[env-gcp]: https://github.com/YundaeLeeSong/ydjs-env-gcp#cloud-provider-profile
